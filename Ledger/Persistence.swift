@@ -3,6 +3,8 @@
 //  Ledger
 //
 //  Created by rushil prajapati on 08/08/26.
+//  Developed by rushil_prj
+//  Source: https://github.com/rushilprj/ledger
 //
 
 import CoreData

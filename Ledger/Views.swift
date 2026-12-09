@@ -1660,10 +1660,16 @@ struct ProfileView: View {
                     }
                 }
 
-                Section("Account") {
+                Section {
                     Button("Lock / Log Out", role: .destructive) {
                         auth.logout()
                     }
+                } header: {
+                    Text("Account")
+                } footer: {
+                    Text("Ledger • Developed by rushil_prj")
+                        .frame(maxWidth: .infinity, alignment: .center)
+                        .padding(.top, 12)
                 }
             }
             .navigationTitle("Profile")
@@ -1744,6 +1750,40 @@ struct SettingsView: View {
                         auth.clearPIN()
                     }
                 }
+            }
+
+            Section {
+                HStack {
+                    Label("Developer", systemImage: "hammer.fill")
+                    Spacer()
+                    Text("rushil_prj")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(theme.accentColor)
+                }
+                HStack {
+                    Label("Version", systemImage: "sparkles")
+                    Spacer()
+                    Text("1.0.0")
+                        .foregroundStyle(.secondary)
+                }
+                if let repoURL = URL(string: "https://github.com/rushilprj/ledger") {
+                    Link(destination: repoURL) {
+                        HStack {
+                            Label("GitHub Source", systemImage: "chevron.left.forwardslash.chevron.right")
+                            Spacer()
+                            Text("rushilprj/ledger")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                }
+            } header: {
+                Text("About")
+            } footer: {
+                Text("Developed by rushil_prj • rushilprj.vercel.app")
+                    .font(.caption)
+                    .frame(maxWidth: .infinity, alignment: .center)
+                    .padding(.top, 8)
             }
         }
         .navigationTitle("Settings")
@@ -1832,6 +1872,21 @@ struct LoginView: View {
             }
 
             Spacer()
+
+            HStack(spacing: 6) {
+                Image(systemName: "chevron.left.forwardslash.chevron.right")
+                    .font(.caption2.bold())
+                    .foregroundStyle(theme.accentColor)
+                Text("Developed by ")
+                    .foregroundStyle(.secondary)
+                + Text("rushil_prj")
+                    .fontWeight(.semibold)
+                    .foregroundStyle(theme.accentColor)
+            }
+            .font(.caption)
+            .padding(.horizontal, 14)
+            .padding(.vertical, 7)
+            .background(theme.accentColor.opacity(0.10), in: Capsule())
         }
         .padding(24)
         .onAppear {
@@ -1955,6 +2010,21 @@ struct PinVerifyView: View {
             }
 
             Spacer()
+
+            HStack(spacing: 6) {
+                Image(systemName: "chevron.left.forwardslash.chevron.right")
+                    .font(.caption2.bold())
+                    .foregroundStyle(theme.accentColor)
+                Text("Developed by ")
+                    .foregroundStyle(.secondary)
+                + Text("rushil_prj")
+                    .fontWeight(.semibold)
+                    .foregroundStyle(theme.accentColor)
+            }
+            .font(.caption)
+            .padding(.horizontal, 14)
+            .padding(.vertical, 7)
+            .background(theme.accentColor.opacity(0.10), in: Capsule())
         }
         .padding(24)
         .sensoryFeedback(.error, trigger: errorTrigger)

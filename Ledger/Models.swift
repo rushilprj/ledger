@@ -1,3 +1,11 @@
+//
+//  Models.swift
+//  Ledger
+//
+//  Developed by rushil_prj
+//  Source: https://github.com/rushilprj/ledger
+//
+
 import Foundation
 import Combine
 import SwiftUI

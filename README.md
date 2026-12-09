@@ -1,5 +1,7 @@
 # Ledger — Native SwiftUI Personal Finance iOS App
 
+> **Developed by [`rushil_prj`](https://rushilprj.vercel.app)** · GitHub: [`@rushilprj`](https://github.com/rushilprj) · Native iPhone SwiftUI App
+
 A native iPhone personal finance, budgeting, and wealth-tracking application crafted with **SwiftUI**, **Swift Charts**, **Vision OCR**, **Core Data**, and **LocalAuthentication**.
 
 ---
@@ -58,3 +60,14 @@ Ledger/
 ├── LedgerTests/
 └── LedgerUITests/
 ```
+
+---
+
+## 👨‍💻 Developer & Credits
+
+* **Developer:** **rushil_prj** (Rushil Prajapati)
+* **GitHub:** [@rushilprj](https://github.com/rushilprj)
+* **Source Repository:** [github.com/rushilprj/ledger](https://github.com/rushilprj/ledger)
+* **Case Study & Portfolio:** [rushilprj.vercel.app/projects/ledger](https://rushilprj.vercel.app/projects/ledger)
+
+> **Developed by `rushil_prj`** · Released under the [MIT License](LICENSE) © 2026 `rushil_prj`.
